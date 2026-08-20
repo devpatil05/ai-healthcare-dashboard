@@ -30,42 +30,52 @@ It includes a modern dashboard interface with patient statistics, appointment de
 - CSS3
 - Git & GitHub
 
-🏗️ Project Structure
+## 🏗️ Project Structure
 
+```
 ai-healthcare-dashboard/
 │
 ├── public/
 │
 ├── src/
 │   ├── assets/
-│   ├── App.jsx
+│   │   ├── hero.png
+│   │   ├── react.svg
+│   │   └── vite.svg
+│   │
 │   ├── App.css
+│   ├── App.jsx
 │   └── main.jsx
 │
 ├── .gitignore
+├── eslint.config.js
 ├── index.html
 ├── package.json
 ├── package-lock.json
 └── README.md
 
+```
+
+
+
 ⚙️ Installation & Setup
 
 1. Clone the repository
-
+```
 git clone https://github.com/devpatil05/ai-healthcare-dashboard.git
-
+```
 2. Open the project
-
+```
 cd ai-healthcare-dashboard
-
+```
 3. Install dependencies
-
+```
 npm install
-
+```
 4. Start the development server
-
+```
 npm run dev
-
+```
 The application will run locally using the Vite development server.
 
 📌 Future Enhancements
